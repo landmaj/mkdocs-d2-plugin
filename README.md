@@ -2,6 +2,11 @@
 
 A plugin for embedding D2 diagrams in MkDocs.
 
+> [!WARNING]
+> With MkDocs being dead and d2 no longer being made by humans (or for humans),
+> I lost any interest in maintaining the plugin. It will be forever frozen in time,
+> untouched by an LLM.
+
 **Documentation and live demo can be found
 [here](https://landmaj.github.io/mkdocs-d2-plugin/).**
 
